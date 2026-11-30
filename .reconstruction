@@ -1,0 +1,2 @@
+Reconstruction du 30.11.2026 : prise en compte des clés publishables Supabase (rotation des clés, étape 3).
+Fichier sans effet sur l’application ; il sert uniquement à déclencher le build.
